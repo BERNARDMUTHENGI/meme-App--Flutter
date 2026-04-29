@@ -1,0 +1,128 @@
+{
+  "project_info": {
+    "project_number": "609423600078",
+    "firebase_url": "https://meme-it-a291a-default-rtdb.firebaseio.com",
+    "project_id": "meme-it-a291a",
+    "storage_bucket": "meme-it-a291a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609423600078:android:d6aa99bee1b8fed9d3239f",
+        "android_client_info": {
+          "package_name": "com.example.memes_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "609423600078-04bijg75abml5cingvk5a5pff8da0dcn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJsYh6om_CLAPa5vqjRt8f9QVTbx9CWBE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "609423600078-04bijg75abml5cingvk5a5pff8da0dcn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "609423600078-vod04jj88uk9dkrqkoatpdv9si4bgu5i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.memesApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609423600078:android:dfbbcfb89224f61bd3239f",
+        "android_client_info": {
+          "package_name": "com.memeit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "609423600078-pp0ickogt7fsu9al80ce6hmrurv3v47d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.memeit",
+            "certificate_hash": "e151c317643119ddc24528fe5809ebf579e52bb0"
+          }
+        },
+        {
+          "client_id": "609423600078-04bijg75abml5cingvk5a5pff8da0dcn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJsYh6om_CLAPa5vqjRt8f9QVTbx9CWBE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "609423600078-04bijg75abml5cingvk5a5pff8da0dcn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "609423600078-vod04jj88uk9dkrqkoatpdv9si4bgu5i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.memesApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609423600078:android:e0a01f76d76204add3239f",
+        "android_client_info": {
+          "package_name": "com.trend.memeapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "609423600078-04bijg75abml5cingvk5a5pff8da0dcn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJsYh6om_CLAPa5vqjRt8f9QVTbx9CWBE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "609423600078-04bijg75abml5cingvk5a5pff8da0dcn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "609423600078-vod04jj88uk9dkrqkoatpdv9si4bgu5i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.memesApp"
+              }
+            }
+          ]
+        }
+      },
+      "admob_app_id": "ca-app-pub-9837009604374958~2636120868"
+    }
+  ],
+  "configuration_version": "1"
+}

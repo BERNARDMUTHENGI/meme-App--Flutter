@@ -1,0 +1,34 @@
+buildscript {
+    repositories { // Add this block to define repositories for the buildscript
+        google() // Include the Google repository
+        mavenCentral() // Include Maven Central repository
+    }
+    dependencies {
+        // Apply Google services plugin for Firebase
+        classpath("com.google.gms:google-services:4.4.2")
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
+
+
+
+
+
